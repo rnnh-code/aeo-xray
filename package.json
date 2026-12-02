@@ -1,0 +1,19 @@
+{
+  "name": "aeo-xray",
+  "version": "1.0.0",
+  "description": "Free, zero-dependency AEO/GEO X-Ray tool: inspect what AI crawlers actually receive, catch same-page contradictions, and generate an AI Nutrition Label + coding-agent fix prompt.",
+  "type": "module",
+  "scripts": {
+    "dev": "node src/dev-server.js",
+    "test": "node --test test/fixtures.test.js",
+    "test:live": "node test/live-10.test.js",
+    "deploy": "npx wrangler deploy"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "4.170.0"
+  }
+}

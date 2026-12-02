@@ -1,0 +1,9 @@
+name = "aeo-xray"
+main = "src/worker.js"
+compatibility_date = "2026-11-01"
+workers_dev = false
+preview_urls = false
+
+routes = [
+  { pattern = "aeo.rainazar.com", custom_domain = true }
+]
