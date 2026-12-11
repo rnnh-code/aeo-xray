@@ -31,13 +31,17 @@ export async function freeSearch(query, transport=fetch, apiKey='') {
   const headers = apiKey
     ? {'Content-Type':'application/json','Authorization':'Bearer '+apiKey}
     : {'Content-Type':'application/json','X-Tavily-Access-Mode':'keyless'};
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 35000);
   try {
     res = await transport('https://api.tavily.com/search', {
-      method:'POST', credentials:'omit', redirect:'error', signal:AbortSignal.timeout(35000),
+      method:'POST', redirect:'manual', signal:controller.signal,
       headers,
       body:JSON.stringify({query,include_answer:'advanced',search_depth:'basic',max_results:5})
     });
   } catch { throw Error('The free search service could not be reached. Please try again later.'); }
+  finally { clearTimeout(timer); }
+  if (res.status >= 300 && res.status < 400) throw Error('The free search service could not be reached. Please try again later.');
   if ([401,402,403,429,432,433].includes(res.status)) throw Error(FREE_LIMIT);
   if (!res.ok) throw Error('The free search service is unavailable. Please try again later.');
   const data = await res.json();

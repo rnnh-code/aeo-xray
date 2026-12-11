@@ -289,8 +289,8 @@ test('visibility always uses anonymous search and stops immediately at the free 
   const limited=async (url,options)=>{
     assert.equal(url,'https://api.tavily.com/search');
     assert.deepEqual(options.headers,{'Content-Type':'application/json','X-Tavily-Access-Mode':'keyless'});
-    assert.equal(options.credentials,'omit');
-    assert.equal(options.redirect,'error');
+    assert.equal(options.credentials,undefined);
+    assert.equal(options.redirect,'manual');
     assert.ok(!JSON.stringify(options.body).includes('api_key'));
     calls++;return new Response('',{status:429});
   };
