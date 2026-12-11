@@ -222,6 +222,7 @@ function extractMetaTags(cleanHtml) {
   let description = '';
   let ogTitle = '';
   let ogDescription = '';
+  let ogSiteName = '';
   const robotsMetaEntries = [];
   let canonical = '';
 
@@ -236,6 +237,7 @@ function extractMetaTags(cleanHtml) {
     }
     if (prop === 'og:title' && !ogTitle) ogTitle = content;
     if (prop === 'og:description' && !ogDescription) ogDescription = content;
+    if (prop === 'og:site_name' && !ogSiteName) ogSiteName = content;
   }
 
   const linkTags = cleanHtml.match(/<link\b[^<>]*>/gi) || [];
@@ -256,6 +258,7 @@ function extractMetaTags(cleanHtml) {
     description,
     ogTitle,
     ogDescription,
+    ogSiteName,
     robotsMeta,
     robotsMetaEntries,
     canonical,

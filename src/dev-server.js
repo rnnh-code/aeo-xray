@@ -6,6 +6,7 @@
  */
 
 import http from 'node:http';
+import { Readable } from 'node:stream';
 import worker from './worker.js';
 
 const PORT = Number(process.env.PORT || 8788);
@@ -35,13 +36,16 @@ const server = http.createServer(async (req, res) => {
       headers,
     });
 
-    const response = await worker.fetch(request);
+    const response = await worker.fetch(request, process.env);
     res.statusCode = response.status;
     for (const [k, v] of response.headers.entries()) {
       res.setHeader(k, v);
     }
-    const buf = Buffer.from(await response.arrayBuffer());
-    res.end(buf);
+    if (response.body) {
+      Readable.fromWeb(response.body).pipe(res);
+    } else {
+      res.end();
+    }
   } catch (err) {
     console.error('Local dev-server error:', err);
     res.statusCode = 500;

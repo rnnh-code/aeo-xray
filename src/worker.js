@@ -5,7 +5,9 @@
  */
 
 import { analyzeUrl, compareUrls } from './core/analyze.js';
+import { handleVisibilityApi } from './core/visibility-handler.js';
 import { renderAppHtml, renderClientJs } from './ui/template.js';
+import { visibilityHtml, visibilityJs } from './ui/visibility.js';
 import { OG_PNG_BASE64 } from './ui/og-png.js';
 
 const ipBuckets = new Map();
@@ -105,6 +107,24 @@ export default {
             ...SECURITY_HEADERS,
           },
         });
+      }
+
+      if (url.pathname === '/api/visibility') {
+        if (isHead) {
+          return new Response(null, { status: 405, headers: SECURITY_HEADERS });
+        }
+        return await handleVisibilityApi(request, env, ctx, SECURITY_HEADERS);
+      }
+
+      if (url.pathname === '/visibility' || url.pathname === '/visibility.js') {
+        const script = url.pathname.endsWith('.js');
+        const body = script ? visibilityJs : visibilityHtml();
+        return new Response(isHead ? null : body, { headers: {
+          ...SECURITY_HEADERS,
+          'Content-Type': script ? 'application/javascript; charset=utf-8' : 'text/html; charset=utf-8',
+          'Content-Security-Policy': "default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; connect-src 'self'; form-action 'none'; frame-ancestors 'none'; base-uri 'none'",
+          'Cache-Control': 'no-store',
+        } });
       }
 
       if (url.pathname === '/app.js') {

@@ -541,6 +541,7 @@ export function renderAppHtml(origin = 'https://aeo.rainazar.com') {
       <nav class="top-links">
         <a href="https://rainazar.com" rel="noopener">rainazar.com</a>
         <a href="https://github.com/rnnh-code/aeo-xray" rel="noopener">GitHub</a>
+        <a href="/visibility">Do customers find you in AI search?</a>
         <a href="#honest-scope">How it works</a>
       </nav>
     </header>

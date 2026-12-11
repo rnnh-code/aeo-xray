@@ -1,0 +1,394 @@
+{
+  "version": 3,
+  "site": "calendly.com",
+  "profile": {
+    "name": "Calendly",
+    "category": "Meeting Scheduling Platform",
+    "market": "online",
+    "sources": [
+      {
+        "url": "https://meetergo.com/en/magazine/what-is-calendly",
+        "title": "What Is Calendly? Features, Pricing and Real Limits"
+      },
+      {
+        "url": "https://tavily.com/knowledge/company/R6nlBMdaIhQD",
+        "title": "Calendly"
+      },
+      {
+        "url": "https://www.softwaresuggest.com/calendly",
+        "title": "Calendly Features, Pricing, Reviews & Ratings in 2026"
+      },
+      {
+        "url": "https://www.packeddata.com/calendly-customers",
+        "title": "Companies using Calendly | Calendly Customers"
+      },
+      {
+        "url": "https://www.knock-ai.com/blog/calendly-review",
+        "title": "Calendly Review (2026): Features, Pricing & Pros and Cons"
+      }
+    ],
+    "tests": [
+      {
+        "q": "Where can I find a scheduling tool that lets a sales team publish discovery links with automated reminders and CRM integration?",
+        "check": "Check whether the vendor's pricing page lists a Standard Plus tier at $24/seat/mo that includes these features."
+      },
+      {
+        "q": "Which platform supports round-robin meeting routing for a recruiting team to distribute interview slots without a coordinator?",
+        "check": "Check whether the product feature list explicitly includes Meeting Routing Software and round-robin scheduling."
+      },
+      {
+        "q": "Is there a booking service that allows consultants to accept paid appointments with payment processing integrated into the scheduling link?",
+        "check": "Check whether the platform's capabilities include Payment Processing for Meetings and event type customization."
+      },
+      {
+        "q": "Where can I get a scheduling app that syncs with Google Calendar and Zoom for a freelancer holding open office hours?",
+        "check": "Check whether the integration list includes Google Calendar and Zoom and if a free plan is available for one active event type."
+      },
+      {
+        "q": "Which online tool provides admin management controls and contact management for an enterprise customer success team?",
+        "check": "If you sell to customer success teams, check whether your team page shows who can manage bookings and customer details."
+      }
+    ]
+  },
+  "answers": [
+    {
+      "question": "Where can I find a scheduling tool that lets a sales team publish discovery links with automated reminders and CRM integration?",
+      "check": "Check whether the vendor's pricing page lists a Standard Plus tier at $24/seat/mo that includes these features.",
+      "providers": [
+        {
+          "name": "Calendly",
+          "reason": "Offers unlimited event types, automated reminders, and integrations with Salesforce and HubSpot on its Standard plan."
+        },
+        {
+          "name": "HubSpot Meetings",
+          "reason": "Provides CRM logging, individual and team links, and sends reminders tied to HubSpot sequences with deal data personalization."
+        },
+        {
+          "name": "Chili Piper",
+          "reason": "Features lead qualification, CRM routing, and instant booking with reminders folded into its broader meeting engagement suite."
+        },
+        {
+          "name": "RevenueHero",
+          "reason": "Focuses on qualified B2B demo bookings with advanced lead routing and CRM integration for Salesforce and HubSpot."
+        },
+        {
+          "name": "Simply Set",
+          "reason": "Enables prospect self-scheduling with AI reminders and offers a free plan for sales teams."
+        },
+        {
+          "name": "Koalendar",
+          "reason": "Provides unlimited links, calendar sync, and round-robin scheduling on paid plans with integrations through tools like Zapier."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://marketbetter.ai/blog/best-meeting-scheduling-software-sales-teams-2026",
+          "title": "Best Scheduling Tools for Sales Teams 2026: 12 Compared (Chili Piper, Calendly, RevenueHero) | Blog | MarketBetter"
+        },
+        {
+          "url": "https://simplyset.io/blog/best-scheduling-software-for-sales-teams",
+          "title": "Best Scheduling Software for Sales Teams 2026 | Simply Set | Simply Set - AI Scheduling"
+        },
+        {
+          "url": "https://koalendar.com/blog/best-scheduling-software-for-sales-teams",
+          "title": "8 Sales Meeting Schedulers Compared: Prices & Features (2026)"
+        },
+        {
+          "url": "https://alexberman.com/top-meeting-scheduling-tools",
+          "title": "Top Meeting Scheduling Tools for Sales Teams"
+        },
+        {
+          "url": "https://www.sparrowcrm.com/blogs/ai-scheduling-tools",
+          "title": "9 Best AI Scheduling Tools for Sales Teams in 2026"
+        }
+      ],
+      "namedOwner": true
+    },
+    {
+      "question": "Which platform supports round-robin meeting routing for a recruiting team to distribute interview slots without a coordinator?",
+      "check": "Check whether the product feature list explicitly includes Meeting Routing Software and round-robin scheduling.",
+      "providers": [
+        {
+          "name": "Cal.com",
+          "reason": "Automatically distributes interview meetings across available team members in a rotation based on predefined rules without manual assignment."
+        },
+        {
+          "name": "Calendly",
+          "reason": "Offers round-robin event types and team scheduling links that distribute phone-screen volume evenly across a sourcing team without a coordinator."
+        },
+        {
+          "name": "Meetergo",
+          "reason": "Provides round-robin distribution for recruiting teams to route interview bookings and prevent concentrating volume on one coordinator."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://cal.com/blog/cal-meeting-workflow-automation-for-recruitment",
+          "title": "Recruitment Workflow Automation with Cal.com (2026)"
+        },
+        {
+          "url": "https://cal.com/blog/round-robin-calendar-scheduling-a-complete-guide-for-businesses",
+          "title": "What Is Round Robin Scheduling? A Complete Guide for Teams (2027)"
+        },
+        {
+          "url": "https://zipdo.co/best/round-robin-software",
+          "title": "Top 10 Best Round Robin Software | Ranked for 2026"
+        },
+        {
+          "url": "https://meetergo.com/en/magazine/round-robin-meeting",
+          "title": "Round Robin Scheduling: How It Works and How to Set It Up"
+        },
+        {
+          "url": "https://aiwithmichal.com/tools/calendly",
+          "title": "Calendly for Recruiting & Interview Scheduling | AI with Michal"
+        }
+      ],
+      "namedOwner": true
+    },
+    {
+      "question": "Is there a booking service that allows consultants to accept paid appointments with payment processing integrated into the scheduling link?",
+      "check": "Check whether the platform's capabilities include Payment Processing for Meetings and event type customization.",
+      "providers": [
+        {
+          "name": "Acuity Scheduling",
+          "reason": "It supports native paid bookings, accepting full payment or deposits at booking time via Stripe, Square, or PayPal."
+        },
+        {
+          "name": "Calendly",
+          "reason": "The sources list it as a scheduler that supports native Stripe or PayPal integration to collect payment at booking time."
+        },
+        {
+          "name": "Cal.com",
+          "reason": "The sources identify it as a scheduler that supports native Stripe or PayPal integration to collect payment at booking time."
+        },
+        {
+          "name": "Agiled",
+          "reason": "The sources identify it as a scheduler that supports native Stripe or PayPal integration to collect payment at booking time."
+        },
+        {
+          "name": "TidyCal",
+          "reason": "The sources identify it as a scheduler that supports native Stripe or PayPal integration to collect payment at booking time."
+        },
+        {
+          "name": "SavvyCal",
+          "reason": "The sources identify it as a scheduler that supports native Stripe or PayPal integration to collect payment at booking time."
+        },
+        {
+          "name": "SchedulingKit",
+          "reason": "The sources identify it as a scheduler that supports native Stripe or PayPal integration to collect payment at booking time."
+        },
+        {
+          "name": "Lunacal",
+          "reason": "It is positioned as an all-in-one scheduling tool with payments, specifically relevant for consultants who want booking pages with online payments."
+        },
+        {
+          "name": "SimplyBook.me",
+          "reason": "It offers payment processing, deposits, and service packages through eligible features for consulting firms."
+        },
+        {
+          "name": "Square Appointments",
+          "reason": "It is noted for strong integrated payment capabilities and connected payment records suitable for in-person consulting services."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://timetics.ai/scheduling-software-for-consultants",
+          "title": "10 Best Scheduling Software for Consultants (2026)"
+        },
+        {
+          "url": "https://agiled.app/blog/best-scheduling-software-for-consultants",
+          "title": "12 Best Scheduling Software for Consultants [2026] | Agiled"
+        },
+        {
+          "url": "https://merchantoria.com/industry/booking",
+          "title": "Best Payment Processing for Booking & Merchant Services 2026"
+        },
+        {
+          "url": "https://www.openpr.com/news/4514322/appointment-booking-software-with-payment-2026-report",
+          "title": "Appointment Booking Software With Payment: 2026 Report"
+        },
+        {
+          "url": "https://horizonsdesign.co.uk/blog/the-best-booking-systems-for-small-businesses-a-complete-2026-comparison",
+          "title": "Best Booking Systems for Small Businesses 2026 Comparison"
+        }
+      ],
+      "namedOwner": true
+    },
+    {
+      "question": "Where can I get a scheduling app that syncs with Google Calendar and Zoom for a freelancer holding open office hours?",
+      "check": "Check whether the integration list includes Google Calendar and Zoom and if a free plan is available for one active event type.",
+      "providers": [
+        {
+          "name": "Cal.com",
+          "reason": "The open-source platform offers calendar sync with Google Calendar and is the default choice for freelancers seeking full control without a hefty subscription."
+        },
+        {
+          "name": "TidyCal",
+          "reason": "It supports calendar sync with Google Calendar and integrates with Zoom for video conferencing, featuring a lifetime deal and custom intake forms."
+        },
+        {
+          "name": "Calendly",
+          "reason": "It provides best-in-class calendar sync across Google and native Zoom integrations, along with AI-powered smart scheduling suggestions."
+        },
+        {
+          "name": "Cal Clear",
+          "reason": "It is a free scheduling app that connects with Google Calendar and works with Zoom to offer open slots based on real-time availability."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://fabric.so/de/comparison/best-scheduling-app-for-freelancers",
+          "title": "Best Scheduling App for Freelancers | Fabric – Der Arbeitsbereich, der mitdenkt"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=XAa9sveqvcg",
+          "title": "How to Sync Google Calendar with Zoom [2026 Full Guide]"
+        },
+        {
+          "url": "https://agiled.app/blog/best-scheduling-software-for-freelancers",
+          "title": "12 Best Scheduling Software for Freelancers [2026] | Agiled"
+        },
+        {
+          "url": "https://www.plutio.com/freelancer-magazine/best-scheduling-software-for-freelancers",
+          "title": "Best Scheduling Software for Freelancers in 2026 (Compared)"
+        },
+        {
+          "url": "https://calclear.app/blog/free-scheduling-app-google-calendar.html",
+          "title": "Free Scheduling App for Google Calendar (2026) | Cal Clear"
+        }
+      ],
+      "namedOwner": true
+    },
+    {
+      "question": "Which online tool provides admin management controls and contact management for an enterprise customer success team?",
+      "check": "If you serve large teams, show who can manage bookings and where customer details are kept.",
+      "providers": [
+        {
+          "name": "HubSpot",
+          "reason": "The sources describe HubSpot Service Hub as a customer success tool that runs on a Smart CRM to unify account health, playbooks, and support history, and explicitly mentions its contact management features."
+        },
+        {
+          "name": "Salesforce",
+          "reason": "The sources list Salesforce as a customer success tool that offers lead and contact management along with workflow automation and customizable controls for enterprise businesses."
+        },
+        {
+          "name": "Cust",
+          "reason": "The sources identify Cust as a software that provides contact management, message broadcasting, and tools for organizing customer data to support efficient outreach."
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://www.gartner.com/reviews/market/customer-success-management-platforms",
+          "title": "Best Customer Success Management Platforms Reviews 2026 | Gartner Peer Insights"
+        },
+        {
+          "url": "https://arrows.to/resources/customer-success-tools",
+          "title": "27 Customer Success Software Tools That Teams Are ACTUALLY Using [2021] | Arrows"
+        },
+        {
+          "url": "https://www.intercom.com/learning-center/best-customer-success-tools",
+          "title": "12 Best Customer Success Tools and Platforms (2026)"
+        },
+        {
+          "url": "https://blog.hubspot.com/service/csm-software?hubs_content=blog.hubspot.com%2F&hubs_content-cta=5-best-customer-success-management-tools-what-teams-should-look-for",
+          "title": "5 best customer success management tools: What teams should look for"
+        },
+        {
+          "url": "https://blog.hubspot.com/service/csm-software?ntref=1",
+          "title": "5 best customer success management tools and platforms: What teams should look for"
+        }
+      ],
+      "namedOwner": false,
+      "shortQuestion": "Managing bookings and customer details for a large team"
+    }
+  ],
+  "stopped": "",
+  "skipped": [],
+  "date": "2026-12-08T17:16:20.104Z",
+  "rows": [
+    {
+      "name": "Calendly",
+      "count": 4
+    },
+    {
+      "name": "Cal.com",
+      "count": 3
+    },
+    {
+      "name": "TidyCal",
+      "count": 2
+    },
+    {
+      "name": "Acuity Scheduling",
+      "count": 1
+    },
+    {
+      "name": "Agiled",
+      "count": 1
+    },
+    {
+      "name": "Cal Clear",
+      "count": 1
+    },
+    {
+      "name": "Chili Piper",
+      "count": 1
+    },
+    {
+      "name": "Cust",
+      "count": 1
+    },
+    {
+      "name": "HubSpot",
+      "count": 1
+    },
+    {
+      "name": "HubSpot Meetings",
+      "count": 1
+    },
+    {
+      "name": "Koalendar",
+      "count": 1
+    },
+    {
+      "name": "Lunacal",
+      "count": 1
+    },
+    {
+      "name": "Meetergo",
+      "count": 1
+    },
+    {
+      "name": "RevenueHero",
+      "count": 1
+    },
+    {
+      "name": "Salesforce",
+      "count": 1
+    },
+    {
+      "name": "SavvyCal",
+      "count": 1
+    },
+    {
+      "name": "SchedulingKit",
+      "count": 1
+    },
+    {
+      "name": "Simply Set",
+      "count": 1
+    },
+    {
+      "name": "SimplyBook.me",
+      "count": 1
+    },
+    {
+      "name": "Square Appointments",
+      "count": 1
+    }
+  ],
+  "count": 4,
+  "rank": 1,
+  "tied": false,
+  "linked": 0
+}

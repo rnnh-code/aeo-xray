@@ -11,6 +11,7 @@ Runs identically on **Cloudflare Workers** ($0/month) and **Node >=20** locally.
 3. **AI Crawler & Discovery Audit:** Parses `robots.txt` per RFC 9309 (guaranteed linear-time wildcard matcher, query-string aware, 5xx full-disallow compliant) separating **Search/Live crawlers** (`Googlebot`, `OAI-SearchBot`, `ChatGPT-User`, `Claude-SearchBot`, `Claude-User`, `PerplexityBot`) from **Training crawlers** (`GPTBot`, `ClaudeBot`, `Google-Extended`, `Applebot-Extended`), checks `X-Robots-Tag`, `/llms.txt`, `/sitemap.xml`, and `/shop.md` on Shopify storefronts.
 4. **Hidden Text & Agentic Trap Check:** Separates suspected prompt-injection strings in hidden HTML/comments from benign hidden UI containers.
 5. **Previewable Fix Kit:** Generates a prompt-injection-fenced coding-agent fix prompt (Claude Code, Codex, Cursor), a clean engineering ticket with a POSIX single-quoted `curl` verification command, a starter `llms.txt` built from real page facts, and a downloadable JSON report.
+6. **AI Visibility Check (Beta, `/visibility`):** Reads a website's homepage, picks an unbranded customer question plus two one-tap alternative angles, queries Tavily AI search, separates **You appeared**, **Others appeared**, and **We couldn’t get a useful answer**, deduplicates brands across SKU variants, and lets visitors inspect the cited sources. Supports optional `TAVILY_API_KEY` (via `wrangler secret put TAVILY_API_KEY`) or keyless free mode, with 24-hour caching, per-IP limits, and bundled saved examples when free access pauses.
 
 ## What it intentionally does NOT do
 
